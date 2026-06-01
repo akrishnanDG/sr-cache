@@ -1,2 +1,2 @@
-confluent-kafka[avro,schemaregistry]==2.6.0
+confluent-kafka[avro,schemaregistry]==2.14.0
 fastavro
